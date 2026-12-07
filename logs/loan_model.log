@@ -1,0 +1,144 @@
+2026-10-03 20:09:24,068 - INFO - ==========================================
+2026-10-03 20:09:24,069 - INFO - Regression Pipeline Started
+2026-10-03 20:09:24,069 - INFO - ==========================================
+2026-10-03 20:09:24,069 - INFO - Loading dataset from: artifacts/data/raw/health_insurance_cost_raw.csv
+2026-10-03 20:09:24,177 - INFO - Handling duplicate records
+2026-10-03 20:09:24,206 - INFO - Handling missing values
+2026-10-03 20:09:24,246 - INFO - Starting Full Regression EDA Execution
+2026-10-03 20:09:24,246 - INFO - Generating Univariate Numerical Distributions
+2026-10-03 20:09:27,685 - INFO - Saved numerical univariate chart to artifacts/visuals\Univariate Analysis - Numerical Variables Distribution.png
+2026-10-03 20:09:27,687 - INFO - Generating Univariate Categorical Composition
+2026-10-03 20:09:28,347 - INFO - Saved categorical univariate chart to artifacts/visuals\Univariate Analysis - Categorical Variables Composition.png
+2026-10-03 20:09:28,347 - INFO - Generating Bivariate Numerical Scatter Plots against Annual_Insurance_Cost
+2026-10-03 20:09:31,343 - INFO - Saved numerical bivariate scatter plots to artifacts/visuals\Bivariate Analysis - Numerical Variables vs Target Variable Scatter Plots.png
+2026-10-03 20:09:31,343 - INFO - Generating Bivariate Box Plots against Annual_Insurance_Cost
+2026-10-03 20:14:19,906 - INFO - Saved categorical bivariate box plots to artifacts/visuals\Bivariate Analysis - Categorical Variables vs Target Variable Box Plots.png
+2026-10-03 20:14:19,906 - INFO - Full Regression EDA Execution Completed Successfully
+2026-10-03 20:14:19,906 - INFO - Splitting features and target
+2026-10-03 20:14:19,909 - INFO - Encoding categorical variables
+2026-10-03 20:14:19,931 - INFO - Train-test split
+2026-10-03 20:14:19,951 - INFO - Training Random Forest Regressor
+2026-10-03 20:14:41,613 - INFO - Making predictions
+2026-10-03 20:14:41,807 - INFO - Evaluating regression model
+2026-10-03 20:14:41,815 - INFO - Saving model artifact to: artifacts/models/regression_rf_model.joblib
+2026-10-03 20:14:42,018 - INFO - Regression Pipeline completed successfully
+2026-10-03 20:16:26,444 - INFO - ==========================================
+2026-10-03 20:16:26,444 - INFO - Regression Pipeline Started
+2026-10-03 20:16:26,445 - INFO - ==========================================
+2026-10-03 20:16:26,445 - INFO - Loading dataset from: artifacts/data/raw/health_insurance_cost_raw.csv
+2026-10-03 20:16:26,532 - INFO - Handling duplicate records
+2026-10-03 20:16:26,577 - INFO - Handling missing values
+2026-10-03 20:16:26,639 - INFO - Starting Full Regression EDA Execution
+2026-10-03 20:16:26,640 - INFO - Generating Univariate Numerical Distributions
+2026-10-03 20:16:30,286 - INFO - Saved numerical univariate chart to artifacts/visuals\Univariate Analysis - Numerical Variables Distribution.png
+2026-10-03 20:16:30,286 - INFO - Generating Univariate Categorical Composition
+2026-10-03 20:16:30,866 - INFO - Saved categorical univariate chart to artifacts/visuals\Univariate Analysis - Categorical Variables Composition.png
+2026-10-03 20:16:30,866 - INFO - Generating Bivariate Numerical Scatter Plots against Annual_Insurance_Cost
+2026-10-03 20:16:34,710 - INFO - Saved numerical bivariate scatter plots to artifacts/visuals\Bivariate Analysis - Numerical Variables vs Target Variable Scatter Plots.png
+2026-10-03 20:16:34,711 - INFO - Generating Bivariate Box Plots against Annual_Insurance_Cost
+2026-10-03 20:16:36,366 - INFO - Saved categorical bivariate box plots to artifacts/visuals\Bivariate Analysis - Categorical Variables vs Target Variable Box Plots.png
+2026-10-03 20:16:36,367 - INFO - Full Regression EDA Execution Completed Successfully
+2026-10-03 20:16:36,367 - INFO - Splitting features and target
+2026-10-03 20:16:36,369 - INFO - Encoding categorical variables
+2026-10-03 20:16:36,391 - INFO - Train-test split
+2026-10-03 20:16:36,406 - INFO - Training Random Forest Regressor
+2026-10-03 20:16:49,600 - INFO - Making predictions
+2026-10-03 20:16:49,694 - INFO - Evaluating regression model
+2026-10-03 20:16:49,697 - INFO - Saving model artifact to: artifacts/models/regression_rf_model.joblib
+2026-10-03 20:16:49,834 - INFO - Regression Pipeline completed successfully
+2026-10-05 19:13:57,417 - INFO - ==========================================
+2026-10-05 19:13:57,419 - INFO - Regression Pipeline Started
+2026-10-05 19:13:57,419 - INFO - ==========================================
+2026-10-05 19:13:57,420 - INFO - Loading dataset from: artifacts/data/raw/health_insurance_cost_raw.csv
+2026-10-05 19:13:57,570 - INFO - Handling duplicate records
+2026-10-05 19:13:57,648 - INFO - Handling missing values
+2026-10-05 19:13:57,714 - INFO - Starting Full Regression EDA Execution
+2026-10-05 19:13:57,715 - INFO - Generating Univariate Numerical Distributions
+2026-10-05 19:14:01,941 - INFO - Saved numerical univariate chart to artifacts/visuals\Univariate Analysis - Numerical Variables Distribution.png
+2026-10-05 19:14:01,942 - INFO - Generating Univariate Categorical Composition
+2026-10-05 19:14:02,703 - INFO - Saved categorical univariate chart to artifacts/visuals\Univariate Analysis - Categorical Variables Composition.png
+2026-10-05 19:14:02,704 - INFO - Generating Bivariate Numerical Scatter Plots against Annual_Insurance_Cost
+2026-10-05 19:14:06,816 - INFO - Saved numerical bivariate scatter plots to artifacts/visuals\Bivariate Analysis - Numerical Variables vs Target Variable Scatter Plots.png
+2026-10-05 19:14:06,817 - INFO - Generating Bivariate Box Plots against Annual_Insurance_Cost
+2026-10-05 19:14:08,944 - INFO - Saved categorical bivariate box plots to artifacts/visuals\Bivariate Analysis - Categorical Variables vs Target Variable Box Plots.png
+2026-10-05 19:14:08,945 - INFO - Full Regression EDA Execution Completed Successfully
+2026-10-05 19:14:08,945 - INFO - Splitting features and target
+2026-10-05 19:14:08,947 - INFO - Encoding categorical variables
+2026-10-05 19:14:08,972 - INFO - Train-test split
+2026-10-05 19:14:08,987 - INFO - Training Random Forest Regressor
+2026-10-05 19:14:19,214 - INFO - Making predictions
+2026-10-05 19:14:19,290 - INFO - Evaluating regression model
+2026-10-05 19:14:19,294 - INFO - Saving model artifact to: artifacts/models/regression_rf_model.joblib
+2026-10-05 19:14:19,469 - INFO - Regression Pipeline completed successfully
+2026-10-06 20:35:21,130 - INFO - ==========================================
+2026-10-06 20:35:21,131 - INFO - Regression Pipeline Started
+2026-10-06 20:35:21,131 - INFO - ==========================================
+2026-10-06 20:35:21,131 - INFO - Loading dataset from: artifacts/data/raw/health_insurance_cost_raw.csv
+2026-10-06 20:35:21,190 - INFO - Handling duplicate records
+2026-10-06 20:35:21,225 - INFO - Handling missing values
+2026-10-06 20:35:21,271 - INFO - Starting Full Regression EDA Execution
+2026-10-06 20:35:21,272 - INFO - Generating Univariate Numerical Distributions
+2026-10-06 20:35:23,334 - INFO - Saved numerical univariate chart to artifacts/visuals\Univariate Analysis - Numerical Variables Distribution.png
+2026-10-06 20:35:23,335 - INFO - Generating Univariate Categorical Composition
+2026-10-06 20:35:23,631 - INFO - Saved categorical univariate chart to artifacts/visuals\Univariate Analysis - Categorical Variables Composition.png
+2026-10-06 20:35:23,631 - INFO - Generating Bivariate Numerical Scatter Plots against Annual_Insurance_Cost
+2026-10-06 20:35:25,586 - INFO - Saved numerical bivariate scatter plots to artifacts/visuals\Bivariate Analysis - Numerical Variables vs Target Variable Scatter Plots.png
+2026-10-06 20:35:25,586 - INFO - Generating Bivariate Box Plots against Annual_Insurance_Cost
+2026-10-06 20:35:26,575 - INFO - Saved categorical bivariate box plots to artifacts/visuals\Bivariate Analysis - Categorical Variables vs Target Variable Box Plots.png
+2026-10-06 20:35:26,575 - INFO - Full Regression EDA Execution Completed Successfully
+2026-10-06 20:35:26,576 - INFO - Splitting features and target
+2026-10-06 20:35:26,576 - INFO - Encoding categorical variables
+2026-10-06 20:35:26,584 - INFO - Train-test split
+2026-10-06 20:35:26,588 - INFO - Training Random Forest Regressor
+2026-10-06 20:35:33,711 - INFO - Making predictions
+2026-10-06 20:35:33,785 - INFO - Evaluating regression model
+2026-10-06 20:35:33,787 - INFO - Saving model artifact to: artifacts/models/regression_rf_model.joblib
+2026-10-06 20:35:33,847 - INFO - Regression Pipeline completed successfully
+2026-10-07 12:11:31,222 - INFO - ==========================================
+2026-10-07 12:11:31,223 - INFO - Regression Pipeline Started
+2026-10-07 12:11:31,224 - INFO - ==========================================
+2026-10-07 12:11:31,224 - INFO - Loading dataset from: artifacts/data/raw/health_insurance_cost_raw.csv
+2026-10-07 12:11:31,341 - INFO - Handling duplicate records
+2026-10-07 12:11:31,389 - INFO - Handling missing values
+2026-10-07 12:11:31,431 - INFO - Starting Full Regression EDA Execution
+2026-10-07 12:11:31,431 - INFO - Generating Univariate Numerical Distributions
+2026-10-07 12:11:33,550 - INFO - Saved numerical univariate chart to artifacts/visuals\Univariate Analysis - Numerical Variables Distribution.png
+2026-10-07 12:11:33,551 - INFO - Generating Univariate Categorical Composition
+2026-10-07 12:11:33,936 - INFO - Saved categorical univariate chart to artifacts/visuals\Univariate Analysis - Categorical Variables Composition.png
+2026-10-07 12:11:33,937 - INFO - Generating Bivariate Numerical Scatter Plots against Annual_Insurance_Cost
+2026-10-07 12:11:35,807 - INFO - Saved numerical bivariate scatter plots to artifacts/visuals\Bivariate Analysis - Numerical Variables vs Target Variable Scatter Plots.png
+2026-10-07 12:11:35,808 - INFO - Generating Bivariate Box Plots against Annual_Insurance_Cost
+2026-10-07 12:11:36,674 - INFO - Saved categorical bivariate box plots to artifacts/visuals\Bivariate Analysis - Categorical Variables vs Target Variable Box Plots.png
+2026-10-07 12:11:36,675 - INFO - Full Regression EDA Execution Completed Successfully
+2026-10-07 12:11:36,675 - INFO - Splitting features and target
+2026-10-07 12:11:36,676 - INFO - Encoding categorical variables
+2026-10-07 12:11:36,684 - INFO - Train-test split
+2026-10-07 12:11:36,687 - INFO - Training Random Forest Regressor
+2026-10-07 12:11:43,887 - INFO - Making predictions
+2026-10-07 12:11:43,947 - INFO - Evaluating regression model
+2026-10-07 12:11:43,952 - INFO - Saving model artifact to: artifacts/models/regression_rf_model.joblib
+2026-10-07 12:11:44,076 - INFO - Regression Pipeline completed successfully
+2026-10-07 20:00:07,192 - INFO - ==========================================
+2026-10-07 20:00:07,194 - INFO - Regression Pipeline Started
+2026-10-07 20:00:07,194 - INFO - ==========================================
+2026-10-07 20:00:07,194 - INFO - Loading dataset from: artifacts/data/raw/health_insurance_cost_raw.csv
+2026-10-07 20:00:07,281 - INFO - Handling duplicate records
+2026-10-07 20:00:07,323 - INFO - Handling missing values
+2026-10-07 20:00:07,371 - INFO - Starting Full Regression EDA Execution
+2026-10-07 20:00:07,372 - INFO - Generating Univariate Numerical Distributions
+2026-10-07 20:00:09,218 - INFO - Saved numerical univariate chart to artifacts/visuals\Univariate Analysis - Numerical Variables Distribution.png
+2026-10-07 20:00:09,219 - INFO - Generating Univariate Categorical Composition
+2026-10-07 20:00:09,760 - INFO - Saved categorical univariate chart to artifacts/visuals\Univariate Analysis - Categorical Variables Composition.png
+2026-10-07 20:00:09,761 - INFO - Generating Bivariate Numerical Scatter Plots against Annual_Insurance_Cost
+2026-10-07 20:00:13,300 - INFO - Saved numerical bivariate scatter plots to artifacts/visuals\Bivariate Analysis - Numerical Variables vs Target Variable Scatter Plots.png
+2026-10-07 20:00:13,300 - INFO - Generating Bivariate Box Plots against Annual_Insurance_Cost
+2026-10-07 20:00:15,411 - INFO - Saved categorical bivariate box plots to artifacts/visuals\Bivariate Analysis - Categorical Variables vs Target Variable Box Plots.png
+2026-10-07 20:00:15,412 - INFO - Full Regression EDA Execution Completed Successfully
+2026-10-07 20:00:15,413 - INFO - Splitting features and target
+2026-10-07 20:00:15,416 - INFO - Encoding categorical variables
+2026-10-07 20:00:15,442 - INFO - Train-test split
+2026-10-07 20:00:15,463 - INFO - Training Random Forest Regressor
+2026-10-07 20:00:27,261 - INFO - Making predictions
+2026-10-07 20:00:27,381 - INFO - Evaluating regression model
+2026-10-07 20:00:27,386 - INFO - Saving model artifact to: artifacts/models/regression_rf_model.joblib
+2026-10-07 20:00:27,499 - INFO - Regression Pipeline completed successfully
